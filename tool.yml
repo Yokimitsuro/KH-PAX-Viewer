@@ -1,0 +1,5 @@
+title: KH PAX Viewer
+description: Plays the particle effects of Kingdom Hearts, Kingdom Hearts II and Re:Chain of Memories.
+windows:
+  download: KH-PAX-Viewer-*-win-x64.zip
+  open: KH PAX Viewer.exe
